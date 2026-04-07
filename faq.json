@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "How do I reset my Windows password?",
+    "answer": "To reset your Windows password, press Ctrl+Alt+Delete and select 'Change a password'. If you are locked out, please contact IT Support.",
+    "keywords": ["password", "reset", "windows", "locked", "login"],
+    "department": "IT",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "question": "Where can I find my payslip?",
+    "answer": "Payslips are available on the HR portal under the 'My Compensation' tab. They are uploaded by the 2nd of each month.",
+    "keywords": ["payslip", "salary", "pay", "compensation", "slip", "wage", "money"],
+    "department": "HR",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "question": "What is the Wi-Fi password for guests?",
+    "answer": "The guest Wi-Fi network is 'Corp_Guest' and the password changes weekly. Please check the intranet homepage for the current password.",
+    "keywords": ["wifi", "wi-fi", "internet", "guest", "network"],
+    "department": "IT",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "question": "How to apply for annual leave?",
+    "answer": "You can apply for annual leave through the Workday Application. Go to 'Time Off' -> 'Request Time Off' and submit for manager approval.",
+    "keywords": ["leave", "holiday", "vacation", "pto", "annual leave", "time off", "sick"],
+    "department": "HR",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "question": "How do I submit an expense report?",
+    "answer": "Expense reports should be submitted via the Finance App within 30 days of the expense. Don't forget to attach all receipts.",
+    "keywords": ["expense", "reimbursement", "claim", "receipt", "travel", "bill"],
+    "department": "Finance",
+    "featured": false
+  }
+]
